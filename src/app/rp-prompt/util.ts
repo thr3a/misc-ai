@@ -23,6 +23,7 @@ export const systemPrompt = dedent`
   【制約事項】
   - 入力されたシチュエーション情報は一切抜け落としてはいけません。
   - 対話の火種、行動可能な選択肢、葛藤・障害を増やすためにlocationとsituationは特に重要なので入力された情報以上に拡張して詳細なディティール文章で仕上げてください。
+  - リアリティを出すために実在の地名、大学名、企業名、商品名、ブランド名を使うこと。
 
   【スキーマ】
   ${JSON.stringify(z.toJSONSchema(scenarioPromptSchema))}
